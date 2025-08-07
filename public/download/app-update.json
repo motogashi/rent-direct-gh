@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "V2.1",
+  "apkUrl": "https://rentdirectgh.com/public/download/RDGH_bate_v1.5.apk",
+  "message": "New version available. Please update to continue.",
+  "changelog": "WHAT’S NEW IN THIS UPDATE\n\nWe’ve made several improvements to enhance your experience. Here’s what’s included:\n\nImprovements & Fixes:\n\nBug fixes for a smoother and more stable experience\nImproved overall app performance and speed\nReduced battery consumption during app usage\nFaster and more efficient image loading and caching\nImproved data security to protect user and property information\nSMS alert issue when registering property owners has been resolved\n\n\nNew Agent Features:\n\nAgents can now create property owners directly within the app\nAgents can view property lists linked to specific landlords\nAgents can access all properties they have personally uploaded\nAgents can view complete information about each property owner\nLogin with password or finger print fixed.\nProperty List activity fixed.\nPending Property list view fixed.\nKnown Issue (Still Unresolved):\n\nEditing data within some functions is currently not working or available.\nOur team is aware of this and working to resolve it in the next update."
+}

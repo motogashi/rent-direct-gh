@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="7cfd5ee6-9cc4-442c-9068-4cec1c14c591" name="RentDirectGH" url="https://rentdirectgh.com">
+        <fileTransfer rootFolder="/home/rentdirectgh" accessType="SFTP" host="rentdirectgh.com" port="22" sshConfigId="6649e32e-66b2-4837-a033-3888441923ba" sshConfig="rentdirectgh@rentdirectgh.com:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" connections="6" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+        <option name="numberOfConnections" value="6" />
+      </webServer>
+    </option>
+  </component>
+</project>

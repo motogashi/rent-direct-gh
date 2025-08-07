@@ -1,0 +1,293 @@
+.elementor-37312 .elementor-element.elementor-element-ee48217:not(.elementor-motion-effects-element-type-background), .elementor-37312 .elementor-element.elementor-element-ee48217 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+    background-image: url("../../2015/04/faqs.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+.elementor-37312 .elementor-element.elementor-element-ee48217 > .elementor-background-overlay {
+    background-color: #000000;
+    opacity: 0.51;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-37312 .elementor-element.elementor-element-ee48217 > .elementor-container {
+    min-height: 291px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-ee48217 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-1b41c62 > .elementor-element-populated {
+    margin: 0px 0px 0px 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+    font-family: var(--e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var(--e-global-typography-primary-font-weight);
+    color: var(--e-global-color-primary);
+}
+
+.elementor-37312 .elementor-element.elementor-element-8d0b3e7 > .elementor-widget-container {
+    margin: 0px 0px 0px 10px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-8d0b3e7 {
+    text-align: left;
+}
+
+.elementor-37312 .elementor-element.elementor-element-8d0b3e7 .elementor-heading-title {
+    font-family: "Roboto", Sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.1em;
+    color: #FFFFFF;
+}
+
+.elementor-37312 .elementor-element.elementor-element-778767ae:not(.elementor-motion-effects-element-type-background), .elementor-37312 .elementor-element.elementor-element-778767ae > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-37312 .elementor-element.elementor-element-778767ae {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 80px 0px 80px 0px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-778767ae > .elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-bc-flex-widget .elementor-37312 .elementor-element.elementor-element-75d63261.elementor-column .elementor-widget-wrap {
+    align-items: flex-end;
+}
+
+.elementor-37312 .elementor-element.elementor-element-75d63261.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.elementor-widget-accordion .elementor-accordion-icon, .elementor-widget-accordion .elementor-accordion-title {
+    color: var(--e-global-color-primary);
+}
+
+.elementor-widget-accordion .elementor-accordion-icon svg {
+    fill: var(--e-global-color-primary);
+}
+
+.elementor-widget-accordion .elementor-active .elementor-accordion-icon, .elementor-widget-accordion .elementor-active .elementor-accordion-title {
+    color: var(--e-global-color-accent);
+}
+
+.elementor-widget-accordion .elementor-active .elementor-accordion-icon svg {
+    fill: var(--e-global-color-accent);
+}
+
+.elementor-widget-accordion .elementor-accordion-title {
+    font-family: var(--e-global-typography-primary-font-family), Sans-serif;
+    font-weight: var(--e-global-typography-primary-font-weight);
+}
+
+.elementor-widget-accordion .elementor-tab-content {
+    color: var(--e-global-color-text);
+    font-family: var(--e-global-typography-text-font-family), Sans-serif;
+    font-weight: var(--e-global-typography-text-font-weight);
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-item {
+    border-width: 1px;
+    border-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-item .elementor-tab-content {
+    border-width: 1px;
+    border-top-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-item .elementor-tab-title.elementor-active {
+    border-width: 1px;
+    border-bottom-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-icon, .elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-title {
+    color: #484848;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-icon svg {
+    fill: #484848;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-active .elementor-accordion-icon, .elementor-37312 .elementor-element.elementor-element-a542347 .elementor-active .elementor-accordion-title {
+    color: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-active .elementor-accordion-icon svg {
+    fill: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-accordion-title {
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-tab-title {
+    padding: 30px 30px 30px 30px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-tab-title.elementor-active .elementor-accordion-icon i:before {
+    color: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-tab-title.elementor-active .elementor-accordion-icon svg {
+    fill: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-a542347 .elementor-tab-content {
+    background-color: #FFFFFF;
+    color: #5D6475;
+    font-family: "Roboto", Sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding: 30px 30px 30px 30px;
+}
+
+.elementor-bc-flex-widget .elementor-37312 .elementor-element.elementor-element-c6594af.elementor-column .elementor-widget-wrap {
+    align-items: flex-end;
+}
+
+.elementor-37312 .elementor-element.elementor-element-c6594af.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated {
+    align-content: flex-end;
+    align-items: flex-end;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-item {
+    border-width: 1px;
+    border-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-item .elementor-tab-content {
+    border-width: 1px;
+    border-top-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-item .elementor-tab-title.elementor-active {
+    border-width: 1px;
+    border-bottom-color: #DDDDDD;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-icon, .elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-title {
+    color: #484848;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-icon svg {
+    fill: #484848;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-active .elementor-accordion-icon, .elementor-37312 .elementor-element.elementor-element-456c503 .elementor-active .elementor-accordion-title {
+    color: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-active .elementor-accordion-icon svg {
+    fill: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-accordion-title {
+    font-family: "Roboto", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-tab-title {
+    padding: 30px 30px 30px 30px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-tab-title.elementor-active .elementor-accordion-icon i:before {
+    color: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-tab-title.elementor-active .elementor-accordion-icon svg {
+    fill: #EF8557;
+}
+
+.elementor-37312 .elementor-element.elementor-element-456c503 .elementor-tab-content {
+    background-color: #FFFFFF;
+    color: #5D6475;
+    font-family: "Roboto", Sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding: 30px 30px 30px 30px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-eb3d197:not(.elementor-motion-effects-element-type-background), .elementor-37312 .elementor-element.elementor-element-eb3d197 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-37312 .elementor-element.elementor-element-eb3d197 > .elementor-container {
+    min-height: 50px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-eb3d197 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: -30px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-37312 .elementor-element.elementor-element-eb3d197 > .elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .elementor-37312 .elementor-element.elementor-element-75d63261 {
+        width: 100%;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-c6594af {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .elementor-37312 .elementor-element.elementor-element-ee48217 {
+        margin-top: 69px;
+        margin-bottom: 69px;
+        padding: 30px 30px 30px 30px;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-8d0b3e7 {
+        text-align: center;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-8d0b3e7 .elementor-heading-title {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-37312 .elementor-element.elementor-element-1b41c62 > .elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-8d0b3e7 {
+        text-align: center;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-8d0b3e7 .elementor-heading-title {
+        font-size: 30px;
+    }
+
+    .elementor-37312 .elementor-element.elementor-element-778767ae {
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+}
